@@ -1,0 +1,1 @@
+console.log("Hello, Kanti is learning QA Automation with Javascript")
